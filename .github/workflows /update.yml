@@ -1,4 +1,5 @@
 name: Update VPN Subscription
+
 on:
   schedule:
     - cron: '15 6,18 * * *'
